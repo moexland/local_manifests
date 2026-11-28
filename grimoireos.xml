@@ -9,7 +9,7 @@
   <remove-project name="hardened_malloc"/>
   <project name="hardened_malloc" path="external/hardened_malloc" remote="moexland" revision="b1e9b2a4d2063e808ad6e1ff7583a31402e15238" upstream="refs/heads/17" dest-branch="refs/heads/17"/>
 
-  <project name="platform_external_ibm-plex" path="external/ibm-plex" remote="moexland" revision="37387036069cf355762c8fdaacd833cc36c2f8e0" upstream="refs/heads/17" dest-branch="refs/heads/17"/>
+  <project name="platform_external_ibm-plex" path="external/ibm-plex" remote="moexland" revision="ab0896b18c5e627ef3a3074d8985fe0a603d1065" upstream="refs/heads/17" dest-branch="refs/heads/17"/>
 
-  <project name="mdevtool" path="vendor/mdevtool" remote="moexland" revision="2896d4296c97354e731c7a0f0c93216c95017cdf" upstream="refs/heads/17" dest-branch="refs/heads/17"/>
+  <project name="mdevtool" path="vendor/mdevtool" remote="moexland" revision="4ab0979dc8a82b411885b2f9892d5b4a34499055" upstream="refs/heads/17" dest-branch="refs/heads/17"/>
 </manifest>
